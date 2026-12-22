@@ -7,7 +7,7 @@ from aiogram.types import Message
 from aiogram.enums import ChatAction
 
 from config import BOT_TOKEN, DAILY_LIMIT, validate_config
-from stark_ai.database import (
+from database import (
     init_db, add_message, get_history, clear_history,
     get_usage, increment_usage
 )
