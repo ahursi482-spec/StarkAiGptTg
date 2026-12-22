@@ -11,7 +11,7 @@ from database import (
     init_db, add_message, get_history, clear_history,
     get_usage, increment_usage
 )
-from stark_ai.gemini import generate_answer
+from gemini import generate_answer
 
 logging.basicConfig(
     level=logging.INFO,
